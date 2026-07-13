@@ -6,12 +6,13 @@ The public organization profile is rendered from [`profile/README.md`](profile/R
 
 ## Brand assets
 
-- `profile/assets/logo.svg`: primary mark
-- `profile/assets/logo.png`: transparent 1024 px export
-- `profile/assets/avatar.png`: GitHub organization avatar
-- `profile/assets/banner.svg`: editable profile banner
-- `profile/assets/banner.png`: rendered profile banner
-- `profile/assets/logo-explorations/`: alternate concepts and rationale
+- `profile/assets/logo.png`: canonical Gesta meerkat mark from the brand asset repository
+- `profile/assets/logo.svg`: runtime SVG version of the canonical mark
+- `profile/assets/gesta-mark.png`: black mark for light surfaces
+- `profile/assets/gesta-mark-reversed.png`: white mark for dark surfaces
+- `profile/assets/avatar.png`: GitHub organization avatar, identical to the source mark
+- `profile/assets/banner-background-source.png`: sales deck runtime-control background
+- `profile/assets/banner.png`: GitHub profile crop of the source background
 
 ## Community defaults
 

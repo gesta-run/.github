@@ -4,9 +4,12 @@
 
 Gesta is the control and evidence layer for AI agent operations.
 
-Primary message: **Agent operations, on the record.**
+Primary message: **Scale AI agents without losing control.**
 
-Product promise: **Record. Govern. Prove.**
+Supporting message: **See what agents produce, manage how they work, and block
+high-risk operations or sensitive data leaks before they happen.**
+
+Product pillars: **Visibility. Agent standards. Risk guard. Data guard.**
 
 ## Voice
 
@@ -16,21 +19,32 @@ superlatives, and fear-driven security language.
 
 ## Mark
 
-The Trace Seal is an open geometric `G`. Its continuous stroke represents the
-agent trace, the internal bar represents governance, and the detached terminal
-represents a deed captured as evidence.
+The canonical mark is the meerkat witness used by the Gesta console and the
+shared CloudPilot AI brand asset repository. It represents a calm, watchful
+operator that observes and attests agent activity without becoming a playful
+mascot.
 
-Maintain clear space equal to the terminal dot diameter around the mark. Do not
-rotate, skew, outline, add shadows, or redraw its proportions.
+Maintain generous clear space around the circular mark. Do not rotate, skew,
+outline, add shadows, or redraw its proportions.
 
 ## Color
 
 | Role | Value | Use |
 | --- | --- | --- |
-| Graphite | `#171717` | Primary dark field |
-| Warm white | `#fafafa` | Text and light field |
-| Audit amber | `#fbbf24` | Proof, focus, and brand accent |
-| Neutral | `#a3a3a3` | Secondary text |
+| Black | `#050505` | Primary field |
+| Raised | `#1f1f1f` | Panels and secondary surfaces |
+| Off-white | `#f6f6f6` | Primary text and reversed mark |
+| Control green | `#33d77b` | Primary action and runtime control |
+| Visibility teal | `#28cdc3` | Visibility pillar |
+| Risk red | `#ff6565` | Risk guard and blocked actions |
+| Data gold | `#f5b44b` | Data guard and sensitive findings |
+| Neutral | `#919191` | Secondary text |
 
-The SVG mark uses `currentColor`; apply the palette in its surrounding context.
-Audit amber is an accent, not a background for long-form content.
+Use control green as an accent, not a large background field. The four pillar
+colors communicate product function and should not recolor the meerkat mark.
+
+## Provenance
+
+- Canonical mark: `cloudpilot-ai/assets.cloudpilot.ai/public/logo/gesta.png`
+- Reversed mark: `cloudpilot-ai/assets.cloudpilot.ai/public/logo/gesta-white-bg.png`
+- Slogan, product pillars, and banner background: Gesta sales pitch deck, slide 1
