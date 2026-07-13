@@ -6,7 +6,7 @@
 
 Gesta helps you see what agents produce, manage how they work, and block high-risk operations or sensitive data leaks before they happen.
 
-### Four controls. One runtime loop.
+## Four controls. One runtime loop.
 
 - **Visibility** — see the code, docs, releases, sessions, and tools agents
   actually produce.
@@ -19,6 +19,6 @@ Gesta helps you see what agents produce, manage how they work, and block high-ri
 
 The local runtime enforces controls where agents work. The console gives teams one place to manage policy and review outcomes.
 
-### Work with us
+## Work with us
 
 If you choose to contribute to any of our projects, we would love to work with you and help hone your PRs to near perfection.
