@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1584 396" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Gesta organization banner</title>
+  <desc id="description">Gesta wordmark and the message Agent operations, on the record.</desc>
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#fafafa" stroke-opacity="0.045"/>
+    </pattern>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1260 112) rotate(135) scale(360 280)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fbbf24" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1584" height="396" rx="24" fill="#171717"/>
+  <rect width="1584" height="396" rx="24" fill="url(#grid)"/>
+  <rect width="1584" height="396" rx="24" fill="url(#glow)"/>
+  <g transform="translate(116 98) scale(2)" color="#fbbf24">
+    <g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M73 28A31 31 0 1 0 77 65"/>
+      <path d="M77 65V51H58"/>
+    </g>
+    <circle cx="77" cy="28" r="5" fill="currentColor"/>
+  </g>
+  <text x="350" y="190" fill="#fafafa" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-4">gesta</text>
+  <text x="356" y="244" fill="#a3a3a3" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" letter-spacing="5">AGENT OPERATIONS, ON THE RECORD</text>
+  <path d="M1190 122H1430" stroke="#fafafa" stroke-opacity="0.15"/>
+  <circle cx="1190" cy="122" r="6" fill="#fbbf24"/>
+  <circle cx="1310" cy="122" r="4" fill="#fafafa" fill-opacity="0.35"/>
+  <circle cx="1430" cy="122" r="4" fill="#fafafa" fill-opacity="0.35"/>
+  <text x="1190" y="172" fill="#fafafa" fill-opacity="0.72" font-family="monospace" font-size="18">RECORD</text>
+  <text x="1284" y="172" fill="#fafafa" fill-opacity="0.72" font-family="monospace" font-size="18">GOVERN</text>
+  <text x="1389" y="172" fill="#fafafa" fill-opacity="0.72" font-family="monospace" font-size="18">PROVE</text>
+</svg>

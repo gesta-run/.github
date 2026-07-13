@@ -1,0 +1,8 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Policy Gate</title>
+  <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 22H25V78H38"/>
+    <path d="M62 22H75V78H62"/>
+    <path d="M38 51L47 60L64 39"/>
+  </g>
+</svg>
