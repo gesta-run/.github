@@ -1,24 +1,28 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner.png">
-    <img alt="Gesta — Agent operations, on the record" src="assets/banner.png" width="100%">
+    <img alt="Gesta runtime control layer" src="assets/banner.png" width="100%">
   </picture>
 </div>
 
-## Agents have deeds. Gesta keeps them on the record.
+## Scale AI agents without losing control.
 
-Gesta is the control and evidence layer for AI agent operations. It records what
-agents do, applies governance where actions happen, and preserves the evidence
-teams need to investigate, operate, and prove outcomes.
+See what agents produce, manage how they work, and block high-risk operations or
+sensitive data leaks before they happen.
 
-### What Gesta provides
+### Four controls. One runtime loop.
 
-- **Observe** — follow agent sessions, commands, tool calls, and resource usage
-  as operational activity.
-- **Govern** — apply policies to sensitive data and high-impact actions without
-  losing the context behind a decision.
-- **Prove** — retain durable, queryable evidence for incident response,
-  accountability, and audit workflows.
+- **Visibility** — see the code, docs, releases, sessions, and tools agents
+  actually produce.
+- **Agent standards** — apply one operating playbook for notifications,
+  approvals, tools, data sources, and runbooks.
+- **Risk guard** — warn, require approval, or block high-risk operations before
+  execution.
+- **Data guard** — detect, redact, and stop secrets or sensitive data before
+  they leave policy boundaries.
+
+The local runtime enforces controls where agents work. The console gives teams
+one place to manage policy and review outcomes.
 
 ### Projects
 
@@ -35,4 +39,4 @@ Security reports must be private. Follow our [security policy](../SECURITY.md)
 and never publish credentials, customer data, or unredacted agent evidence in a
 public issue.
 
-<sub>Built for teams that need agents to be useful, accountable, and operable.</sub>
+<sub>Agents have deeds. Gesta records, governs, and proves them.</sub>

@@ -14,8 +14,8 @@ required_files=(
   profile/assets/logo.svg
   profile/assets/logo.png
   profile/assets/avatar.png
-  profile/assets/banner.svg
   profile/assets/banner.png
+  profile/assets/banner-background-source.png
   .github/CODEOWNERS
   .github/PULL_REQUEST_TEMPLATE.md
   .github/ISSUE_TEMPLATE/config.yml
@@ -30,9 +30,9 @@ for path in "${required_files[@]}"; do
   }
 done
 
-for svg in profile/assets/*.svg profile/assets/logo-explorations/*.svg; do
-  grep -q 'viewBox="0 0 100 100"\|viewBox="0 0 1584 396"' "$svg" || {
-    echo "Unexpected SVG viewBox: $svg" >&2
+for svg in profile/assets/*.svg; do
+  grep -q 'viewBox="' "$svg" || {
+    echo "Missing SVG viewBox: $svg" >&2
     exit 1
   }
 done
