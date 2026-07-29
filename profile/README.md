@@ -1,6 +1,6 @@
 <div style="text-align: center">
   <p align="center">
-    <img src="assets/banner.png" with="100%">
+    <img src="assets/banner.png" width="100%">
   </p>
 </div>
 
